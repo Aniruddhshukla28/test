@@ -48,11 +48,4 @@ operators are the symbol which perform operation over the operants
 ** (for power)
 
 
-
-
-
-
-
-
-
 '''
